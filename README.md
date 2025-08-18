@@ -1,6 +1,3 @@
-Absolutely! Let’s make the README **more descriptive and explanatory**, so that anyone visiting the repo fully understands **what SecFlow does, how it works, and how to use it at every stage**. I’ll expand explanations, provide context, and clarify the workflow.
-
----
 
 # **SecFlow – Multi-Layered Security CLI**
 
