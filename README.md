@@ -78,7 +78,7 @@ SecFlow solves this by:
 ## **Installation**
 
 ```bash
-git clone https://github.com/<your-username>/secflow.git
+git clone https://github.com/Arielpetit/secflow.git
 cd secflow
 npm install
 ```
