@@ -1,0 +1,22 @@
+tokens:
+  snyk: "test-snyk-token"
+  invicti: "test-invicti-token"
+
+precommit:
+  enabled: true
+  secrets: true
+  sast_light: true
+
+repo:
+  enabled: true
+  sast: [ "semgrep", "bandit" ]
+  sca: [ "snyk", "npm audit" ]
+  secrets: [ "gitleaks" ]
+
+dast:
+  enabled: true
+  url: "https://example.com"
+
+ai:
+  enabled: true
+  prompt_path: "./prompts"
